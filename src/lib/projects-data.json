@@ -1,6 +1,25 @@
 {
   "projects": [
     {
+      "title": "SupportFlow",
+      "description": {
+        "es": "Sistema completo de gestión de tickets de soporte con control de acceso por roles (Admin, Agente, Cliente). Incluye ciclo de vida de tickets, configuración y seguimiento de SLA, notificaciones en tiempo real, dashboard de rendimiento de agentes y exportación de reportes a PDF/Excel. Desarrollado con React 19, Supabase (Auth + PostgreSQL), Zustand, validación con Zod y TailwindCSS 4.",
+        "en": "Full-featured support ticket management system with role-based access control (Admin, Agent, Client). Includes ticket lifecycle management, SLA configuration and compliance tracking, real-time notifications, agent performance dashboard, and report export to PDF/Excel. Built with React 19, Supabase (Auth + PostgreSQL), Zustand, Zod validation, and TailwindCSS 4."
+      },
+      "repoUrl": "https://github.com/sergiohomet/Support-Flow",
+      "tags": ["React 19", "TypeScript", "Supabase", "PostgreSQL", "Zustand", "Zod", "TailwindCSS 4", "Vite"],
+      "images": [
+        "/supportflow/login.png",
+        "/supportflow/dashboard-cliente.png",
+        "/supportflow/dashboard-agente.png",
+        "/supportflow/crear-ticket.png",
+        "/supportflow/categorias.png",
+        "/supportflow/sla.png",
+        "/supportflow/reportes.png"
+      ],
+      "imageAlt": "SupportFlow project"
+    },
+    {
       "title": "DrinkAPI",
       "description": {
         "es": "Aplicación desarrollada en React, con consumo de API. Implementada con React Router DOM, TailwindCSS, Zustand y Zod para la gestión de estado y validación.",

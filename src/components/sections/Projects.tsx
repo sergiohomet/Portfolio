@@ -42,14 +42,18 @@ export default function Projects() {
                 repositoryLabel={t.projects.repository}
                 tryItLabel={t.projects.tryIt}
                 projectPreviewLabel={t.projects.projectPreview}
+                images={"images" in project ? project.images : undefined}
+                imageAlt={"imageAlt" in project ? project.imageAlt : undefined}
               >
-                <Image
-                  src={project.imageSrc}
-                  alt={project.imageAlt}
-                  width={600}
-                  height={400}
-                  className="object-cover rounded-lg"
-                />
+                {"imageSrc" in project && (
+                  <Image
+                    src={(project as { imageSrc: string }).imageSrc}
+                    alt={(project as { imageAlt: string }).imageAlt}
+                    width={600}
+                    height={400}
+                    className="object-cover rounded-lg"
+                  />
+                )}
               </ProjectCard>
             </StaggerItem>
           );

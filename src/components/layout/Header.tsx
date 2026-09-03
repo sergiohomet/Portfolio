@@ -17,6 +17,7 @@ export default function Header() {
     { href: '#inicio', label: t.nav.home },
     { href: '#experiencia', label: t.nav.experience },
     { href: '#proyectos', label: t.nav.projects },
+    { href: '#contacto', label: t.nav.contact },
   ];
 
   useEffect(() => {
@@ -70,9 +71,6 @@ export default function Header() {
             ))}
           </div>
           <ThemeToggle />
-          <a href="#contacto" className="hidden sm:block">
-            <Button>{t.nav.contact}</Button>
-          </a>
           <div className="md:hidden">
             <Sheet>
               <SheetTrigger asChild>

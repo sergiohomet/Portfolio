@@ -24,7 +24,7 @@ export default function Hero() {
               transition={{ duration: 0.5, ease: [0.21, 0.47, 0.32, 0.98] }}
             >
               <Image
-                src="/sergiohomet.webp"
+                src="/FotoFormal.png"
                 alt="Sergio Homet"
                 width={250}
                 height={250}

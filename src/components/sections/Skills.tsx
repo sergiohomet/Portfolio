@@ -9,11 +9,11 @@ import { FadeIn, Stagger, StaggerItem } from "../ui/fade-in";
 
 const skillCategories = [
   { key: "foundations" as const, skills: ["HTML5", "CSS3", "JavaScript", "TypeScript"] },
-  { key: "framework" as const, skills: ["React", "Next.js", "TailwindCSS", "Sass", "Bootstrap", "Styled-Components"] },
-  { key: "state" as const, skills: ["Redux", "Zustand", "Context API", "React Router", "React Hook Form"] },
-  { key: "backend" as const, skills: ["Node.js", "MySQL", "PostgreSQL"] },
-  { key: "tools" as const, skills: ["Git", "GitHub", "Vite", "NPM"] },
-  { key: "ai" as const, skills: ["Claude Code", "Cursor", "Gemini CLI", "ChatGPT"] },
+  { key: "framework" as const, skills: ["React", "Next.js", "TailwindCSS"] },
+  { key: "state" as const, skills: ["Zustand", "Context API", "React Hook Form"] },
+  { key: "backend" as const, skills: ["Node.js", "PostgreSQL", "Supabase"] },
+  { key: "tools" as const, skills: ["Git", "GitHub", "Vite"] },
+  { key: "ai" as const, skills: ["AI-Assisted Development", "Prompt Engineering", "Code Generation & Review", "AI Workflow Integration"] },
 ];
 
 export default function Skills() {
