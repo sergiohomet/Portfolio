@@ -37,7 +37,7 @@ export function ProjectCard({
   repositoryLabel = "Repository",
   tryItLabel = "Try it",
   projectPreviewLabel = "Project preview",
-  privateLabel = "Private client project",
+  privateLabel = "Private project",
   caseStudy,
   images,
   imageAlt,
