@@ -30,6 +30,10 @@ export type Translations = {
     repository: string;
     tryIt: string;
     projectPreview: string;
+    privateProject: string;
+    caseProblem: string;
+    caseSolution: string;
+    caseResult: string;
   };
   skills: {
     sectionTitle: string;
@@ -119,6 +123,10 @@ export const translations: Record<Locale, Translations> = {
       repository: 'Repository',
       tryIt: 'Try it',
       projectPreview: 'Project preview',
+      privateProject: 'Private project',
+      caseProblem: 'Problem',
+      caseSolution: 'Solution',
+      caseResult: 'Result',
     },
     skills: {
       sectionTitle: 'Skills',
@@ -217,6 +225,10 @@ export const translations: Record<Locale, Translations> = {
       repository: 'Repositorio',
       tryIt: 'Probar',
       projectPreview: 'Visualización del proyecto',
+      privateProject: 'Proyecto privado',
+      caseProblem: 'Problema',
+      caseSolution: 'Solución',
+      caseResult: 'Resultado',
     },
     skills: {
       sectionTitle: 'Habilidades',

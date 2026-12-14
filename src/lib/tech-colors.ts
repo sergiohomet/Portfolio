@@ -18,6 +18,7 @@ export const techColors: Record<string, { bg: string; text: string }> = {
   Zustand: { bg: "rgba(255, 107, 53, 0.15)", text: "#FF6B35" },
   Zod: { bg: "rgba(48, 104, 183, 0.15)", text: "#3068B7" },
   "React Hook Form": { bg: "rgba(236, 89, 144, 0.15)", text: "#EC5990" },
+  "TanStack Query": { bg: "rgba(255, 65, 84, 0.15)", text: "#FF4154" },
   "React Toastify": { bg: "rgba(255, 90, 95, 0.15)", text: "#FF5A5F" },
 
   // Styling
@@ -30,6 +31,7 @@ export const techColors: Record<string, { bg: string; text: string }> = {
   Firebase: { bg: "rgba(255, 196, 0, 0.15)", text: "#FFCA28" },
 
   // Tools & Others
+  Vitest: { bg: "rgba(114, 156, 26, 0.15)", text: "#729B1A" },
   API: { bg: "rgba(255, 107, 107, 0.15)", text: "#FF6B6B" },
   PDF: { bg: "rgba(255, 0, 0, 0.15)", text: "#FF0000" },
   "React Router DOM": { bg: "rgba(255, 97, 97, 0.15)", text: "#FF6161" },

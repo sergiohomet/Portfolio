@@ -2,15 +2,17 @@ import { cn } from "@/lib/utils";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Github, ExternalLink } from "lucide-react";
+import { Github, ExternalLink, Lock } from "lucide-react";
 import type { ReactNode } from "react";
 import { ProjectImageCarousel } from "./ProjectImageCarousel";
 import { techColors } from "@/lib/tech-colors";
 
+export type CaseStudyItem = { label: string; text: string };
+
 type ProjectCardProps = {
   title: string;
   description: string;
-  repoUrl: string;
+  repoUrl?: string;
   liveUrl?: string;
   tags: string[];
   children?: ReactNode;
@@ -18,6 +20,8 @@ type ProjectCardProps = {
   repositoryLabel?: string;
   tryItLabel?: string;
   projectPreviewLabel?: string;
+  privateLabel?: string;
+  caseStudy?: CaseStudyItem[];
   images?: string[];
   imageAlt?: string;
 };
@@ -33,6 +37,8 @@ export function ProjectCard({
   repositoryLabel = "Repository",
   tryItLabel = "Try it",
   projectPreviewLabel = "Project preview",
+  privateLabel = "Private project",
+  caseStudy,
   images,
   imageAlt,
 }: ProjectCardProps) {
@@ -53,6 +59,16 @@ export function ProjectCard({
             )}
           </div>
           <p className="mt-4 text-muted-foreground">{description}</p>
+          {caseStudy && caseStudy.length > 0 && (
+            <dl className="mt-4 space-y-3">
+              {caseStudy.map((item) => (
+                <div key={item.label}>
+                  <dt className="text-xs font-semibold uppercase tracking-wider text-primary">{item.label}</dt>
+                  <dd className="mt-1 text-sm text-muted-foreground">{item.text}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
           <div className="mt-4 flex flex-wrap gap-2">
             {tags.map((tag) => {
               const color = techColors[tag];
@@ -72,12 +88,19 @@ export function ProjectCard({
             })}
           </div>
           <div className="mt-6 flex flex-wrap gap-4">
-            <a href={repoUrl} target="_blank" rel="noopener noreferrer">
-              <Button variant="outline">
-                <Github className="mr-2" />
-                {repositoryLabel}
-              </Button>
-            </a>
+            {repoUrl ? (
+              <a href={repoUrl} target="_blank" rel="noopener noreferrer">
+                <Button variant="outline">
+                  <Github className="mr-2" />
+                  {repositoryLabel}
+                </Button>
+              </a>
+            ) : (
+              <span className="inline-flex items-center gap-2 text-sm text-muted-foreground">
+                <Lock className="h-4 w-4" />
+                {privateLabel}
+              </span>
+            )}
             {liveUrl && (
               <a href={liveUrl} target="_blank" rel="noopener noreferrer">
                 <Button>

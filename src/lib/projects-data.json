@@ -1,12 +1,41 @@
 {
   "projects": [
     {
+      "title": "Contaduría",
+      "description": {
+        "es": "Sistema de gestión contable en producción para una empresa agrícola, organizado en módulos independientes. Backend en Supabase con RLS y tests de base de datos (pgTAP); frontend en React 19 con TanStack Query, React Hook Form y Zod, y límites de arquitectura verificados por ESLint.",
+        "en": "Production accounting system for an agricultural company, built as independent modules. Supabase backend with RLS and database tests (pgTAP); React 19 frontend with TanStack Query, React Hook Form and Zod, with architecture boundaries enforced by ESLint."
+      },
+      "caseStudy": {
+        "problem": {
+          "es": "La liquidación quincenal de más de 250 trabajadores se armaba a mano en planillas de Excel, y las horas se controlaban una por una contra el reloj de asistencia.",
+          "en": "Fortnightly payroll for more than 250 workers was built by hand in Excel sheets, and hours were checked one by one against the attendance clock."
+        },
+        "solution": {
+          "es": "Una app modular donde el registro diario es la fuente de verdad: importa planillas desde Excel, compara cada día con las fichadas del reloj y arma la liquidación, las órdenes de pago y los certificados de trabajo.",
+          "en": "A modular app where the daily log is the single source of truth: it imports Excel timesheets, compares each day with clock punches, and produces payroll, payment orders and work certificates."
+        },
+        "result": {
+          "es": "En producción: los avisos muestran quién fichó y no está en la planilla, las quincenas cerradas quedan congeladas y los pagos salen de los mismos datos, sin volver a cargarlos.",
+          "en": "In production: alerts flag who clocked in but is missing from the timesheet, closed pay periods are frozen, and payments come from the same data without re-entering it."
+        }
+      },
+      "tags": ["React 19", "TypeScript", "Supabase", "PostgreSQL", "TanStack Query", "React Hook Form", "Zod", "TailwindCSS 4", "Vitest"],
+      "images": [
+        "/contaduria/carga-diaria.png",
+        "/contaduria/trabajadores.png",
+        "/contaduria/fincas.png",
+        "/contaduria/reloj.png",
+        "/contaduria/certificados-pagos.png"
+      ],
+      "imageAlt": "Contaduría project"
+    },
+    {
       "title": "SupportFlow",
       "description": {
         "es": "Sistema completo de gestión de tickets de soporte con control de acceso por roles (Admin, Agente, Cliente). Incluye ciclo de vida de tickets, configuración y seguimiento de SLA, notificaciones en tiempo real, dashboard de rendimiento de agentes y exportación de reportes a PDF/Excel. Desarrollado con React 19, Supabase (Auth + PostgreSQL), Zustand, validación con Zod y TailwindCSS 4.",
         "en": "Full-featured support ticket management system with role-based access control (Admin, Agent, Client). Includes ticket lifecycle management, SLA configuration and compliance tracking, real-time notifications, agent performance dashboard, and report export to PDF/Excel. Built with React 19, Supabase (Auth + PostgreSQL), Zustand, Zod validation, and TailwindCSS 4."
       },
-      "repoUrl": "https://github.com/sergiohomet/Support-Flow",
       "tags": ["React 19", "TypeScript", "Supabase", "PostgreSQL", "Zustand", "Zod", "TailwindCSS 4", "Vite"],
       "images": [
         "/supportflow/login.png",
