@@ -125,7 +125,7 @@ export const translations: Record<Locale, Translations> = {
         "Development of the company's internal management system, currently in production.",
         'Independent modules: fortnightly payroll from daily hour logs, Excel timesheet import, attendance-clock reconciliation, payment orders and work certificates.',
         'Working on the operations side too lets me design the system around the real needs of the plant.',
-        'Stack: React 19, TypeScript, Supabase (PostgreSQL with RLS and pgTAP tests), TanStack Query, React Hook Form, Zod and Vitest.',
+        'Stack: React 19, TypeScript, Supabase (PostgreSQL with RLS and database tests), TanStack Query, React Hook Form, Zod and Vitest.',
       ],
       sersacOperatorRole: 'Machine Operator',
       sersacOperatorBullets: [
@@ -257,7 +257,7 @@ export const translations: Record<Locale, Translations> = {
         'Desarrollo del sistema de gestión interno de la empresa, hoy en producción.',
         'Módulos independientes: liquidación quincenal de sueldos a partir del registro diario de horas, importación de planillas desde Excel, control de horas contra el reloj de asistencia, y órdenes de pago y certificados de trabajo.',
         'Trabajar también en la operación me permite diseñar el sistema a partir de las necesidades reales de la planta.',
-        'Stack: React 19, TypeScript, Supabase (PostgreSQL con RLS y tests pgTAP), TanStack Query, React Hook Form, Zod y Vitest.',
+        'Stack: React 19, TypeScript, Supabase (PostgreSQL con RLS y tests de base de datos), TanStack Query, React Hook Form, Zod y Vitest.',
       ],
       sersacOperatorRole: 'Operario Maquinista',
       sersacOperatorBullets: [

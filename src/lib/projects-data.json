@@ -5,8 +5,8 @@
       "year": 2026,
       "category": "business",
       "description": {
-        "es": "Sistema de gestión contable en producción para una empresa agrícola, organizado en módulos independientes. Backend en Supabase con RLS y tests de base de datos (pgTAP); frontend en React 19 con TanStack Query, React Hook Form y Zod, y límites de arquitectura verificados por ESLint.",
-        "en": "Production accounting system for an agricultural company, built as independent modules. Supabase backend with RLS and database tests (pgTAP); React 19 frontend with TanStack Query, React Hook Form and Zod, with architecture boundaries enforced by ESLint."
+        "es": "Sistema de gestión contable en producción para una empresa agrícola, organizado en módulos independientes. Backend en Supabase con RLS y tests de base de datos en SQL; frontend en React 19 con TanStack Query, React Hook Form y Zod, y límites de arquitectura verificados por ESLint.",
+        "en": "Production accounting system for an agricultural company, built as independent modules. Supabase backend with RLS and SQL database tests; React 19 frontend with TanStack Query, React Hook Form and Zod, with architecture boundaries enforced by ESLint."
       },
       "caseStudy": {
         "problem": {
