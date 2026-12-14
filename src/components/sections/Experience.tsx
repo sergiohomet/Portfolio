@@ -22,6 +22,33 @@ export default function Experience() {
         <StaggerItem>
           <Card className="shadow-lg">
             <CardHeader>
+              <CardTitle className="text-2xl font-headline">{t.experience.sersacTitle}</CardTitle>
+              <CardDescription className="flex items-center gap-2 pt-1">
+                <Calendar className="w-4 h-4" />
+                {t.experience.sersacPeriod}
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-5">
+              {[
+                { role: t.experience.sersacDevRole, bullets: t.experience.sersacDevBullets },
+                { role: t.experience.sersacOperatorRole, bullets: t.experience.sersacOperatorBullets },
+              ].map(({ role, bullets }) => (
+                <div key={role}>
+                  <h4 className="font-semibold text-foreground mb-2">{role}</h4>
+                  <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                    {bullets.map((bullet, i) => (
+                      <li key={i}>{bullet}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </CardContent>
+          </Card>
+        </StaggerItem>
+
+        <StaggerItem>
+          <Card className="shadow-lg">
+            <CardHeader>
               <CardTitle className="text-2xl font-headline">{t.experience.freelanceTitle}</CardTitle>
               <CardDescription className="flex items-center gap-2 pt-1">
                 <Calendar className="w-4 h-4" />

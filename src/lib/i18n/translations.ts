@@ -18,6 +18,12 @@ export type Translations = {
   };
   experience: {
     sectionTitle: string;
+    sersacTitle: string;
+    sersacPeriod: string;
+    sersacDevRole: string;
+    sersacDevBullets: string[];
+    sersacOperatorRole: string;
+    sersacOperatorBullets: string[];
     freelanceTitle: string;
     freelancePeriod: string;
     freelanceBullets: string[];
@@ -101,6 +107,21 @@ export const translations: Record<Locale, Translations> = {
     },
     experience: {
       sectionTitle: 'Work Experience',
+      sersacTitle: 'Sersac SAS',
+      sersacPeriod: 'October 2026 – Present · Famaillá, Tucumán',
+      sersacDevRole: 'Full Stack Developer',
+      sersacDevBullets: [
+        "Development of the company's internal management system, currently in production.",
+        'Independent modules: fortnightly payroll from daily hour logs, Excel timesheet import, attendance-clock reconciliation, payment orders and work certificates.',
+        'Working on the operations side too lets me design the system around the real needs of the plant.',
+        'Stack: React 19, TypeScript, Supabase (PostgreSQL with RLS and pgTAP tests), TanStack Query, React Hook Form, Zod and Vitest.',
+      ],
+      sersacOperatorRole: 'Machine Operator',
+      sersacOperatorBullets: [
+        'Operation of the lemon grading line with the Compac Sizer and Spectrim.',
+        'Configuration of sizes, quality grades and defect and disease detection in the vision system.',
+        "Setup of each new batch so the fruit is graded to each destination's requirements.",
+      ],
       freelanceTitle: 'Freelance Software Developer',
       freelancePeriod: 'February 2025 – Present',
       freelanceBullets: [
@@ -203,6 +224,21 @@ export const translations: Record<Locale, Translations> = {
     },
     experience: {
       sectionTitle: 'Experiencia Laboral',
+      sersacTitle: 'Sersac SAS',
+      sersacPeriod: 'Octubre 2026 – Presente · Famaillá, Tucumán',
+      sersacDevRole: 'Programador Full Stack',
+      sersacDevBullets: [
+        'Desarrollo del sistema de gestión interno de la empresa, hoy en producción.',
+        'Módulos independientes: liquidación quincenal de sueldos a partir del registro diario de horas, importación de planillas desde Excel, control de horas contra el reloj de asistencia, y órdenes de pago y certificados de trabajo.',
+        'Trabajar también en la operación me permite diseñar el sistema a partir de las necesidades reales de la planta.',
+        'Stack: React 19, TypeScript, Supabase (PostgreSQL con RLS y tests pgTAP), TanStack Query, React Hook Form, Zod y Vitest.',
+      ],
+      sersacOperatorRole: 'Operario Maquinista',
+      sersacOperatorBullets: [
+        'Operación de la línea de clasificación de limón con el Sizer y el Spectrim de Compac.',
+        'Configuración de calibres, categorías de calidad y detección de defectos y enfermedades en el sistema de visión.',
+        'Configuración de cada lote nuevo para que la fruta salga clasificada según lo que pide cada destino.',
+      ],
       freelanceTitle: 'Freelance Software Developer',
       freelancePeriod: 'Febrero 2025 – Presente',
       freelanceBullets: [
