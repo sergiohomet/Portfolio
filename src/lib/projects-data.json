@@ -18,8 +18,8 @@
           "en": "A modular app where the daily log is the single source of truth: it imports Excel timesheets, compares each day with clock punches, and produces payroll, payment orders and work certificates."
         },
         "result": {
-          "es": "En producción: los avisos muestran quién fichó y no está en la planilla, las quincenas cerradas quedan congeladas y los pagos salen de los mismos datos, sin volver a cargarlos.",
-          "en": "In production: alerts flag who clocked in but is missing from the timesheet, closed pay periods are frozen, and payments come from the same data without re-entering it."
+          "es": "En producción con más de 250 trabajadores cargados y unos 70 liquidados por quincena. Lo que antes llevaba una semana de trabajo cada quincena ahora sale de los mismos datos, sin volver a cargarlos: los avisos muestran quién fichó y no está en la planilla, y las quincenas cerradas quedan congeladas.",
+          "en": "In production with more than 250 workers on record and about 70 paid each pay period. What used to take a full week of work every pay period now comes from the same data, without re-entering it: alerts flag who clocked in but is missing from the timesheet, and closed pay periods are frozen."
         }
       },
       "tags": ["React 19", "TypeScript", "Supabase", "PostgreSQL", "TanStack Query", "React Hook Form", "Zod", "TailwindCSS 4", "Vitest"],
