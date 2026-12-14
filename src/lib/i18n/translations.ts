@@ -134,7 +134,7 @@ export const translations: Record<Locale, Translations> = {
         "Setup of each new batch so the fruit is graded to each destination's requirements.",
       ],
       freelanceTitle: 'Freelance Software Developer',
-      freelancePeriod: 'February 2025 – Present',
+      freelancePeriod: 'February 2025 – September 2026',
       freelanceBullets: [
         'Custom web application development for clients, with full ownership of the cycle: architecture, development, deployment and delivery.',
         'Integration of AI tools (Claude Code, Cursor, Gemini CLI) into the workflow to accelerate deliveries and improve code quality.',
@@ -266,7 +266,7 @@ export const translations: Record<Locale, Translations> = {
         'Configuración de cada lote nuevo para que la fruta salga clasificada según lo que pide cada destino.',
       ],
       freelanceTitle: 'Freelance Software Developer',
-      freelancePeriod: 'Febrero 2025 – Presente',
+      freelancePeriod: 'Febrero 2025 – Septiembre 2026',
       freelanceBullets: [
         'Desarrollo de aplicaciones web a medida para clientes, con ownership completo del ciclo: arquitectura, desarrollo, despliegue y entrega.',
         'Integración de herramientas de IA (Claude Code, Cursor, Gemini CLI) en el flujo de trabajo para acelerar entregas y mejorar calidad del código.',
