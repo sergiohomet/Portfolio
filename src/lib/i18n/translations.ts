@@ -75,6 +75,8 @@ export type Translations = {
     subtitle: string;
     findMe: string;
     linkedinText: string;
+    whatsappText: string;
+    whatsappMessage: string;
     copyEmail: string;
     copied: string;
   };
@@ -207,6 +209,8 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Want to know more about my profile or projects?',
       findMe: 'Or find me at:',
       linkedinText: 'Professional Profile',
+      whatsappText: '+54 9 381 342-4158',
+      whatsappMessage: "Hi Sergio, I saw your portfolio and I'd like to talk about a project.",
       copyEmail: 'Copy email',
       copied: 'Copied!',
     },
@@ -337,6 +341,8 @@ export const translations: Record<Locale, Translations> = {
       subtitle: '¿Quieres conocer más sobre mi perfil o proyectos?',
       findMe: 'O encuéntrame en:',
       linkedinText: 'Perfil Profesional',
+      whatsappText: '+54 9 381 342-4158',
+      whatsappMessage: 'Hola Sergio, vi tu portfolio y me gustaría hablar sobre un proyecto.',
       copyEmail: 'Copiar email',
       copied: '¡Copiado!',
     },

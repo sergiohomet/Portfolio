@@ -3,12 +3,13 @@
 import { useState } from "react";
 import { Section } from "../Section";
 import ContactForm from "../ContactForm";
-import { Mail, Linkedin, Github, Phone, Check } from "lucide-react";
+import { Mail, Linkedin, Github, Phone, MessageCircle, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { FadeIn, Stagger, StaggerItem } from "../ui/fade-in";
 
 const EMAIL = "sergiohomet@gmail.com";
+const WHATSAPP_NUMBER = "5493813424158";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -24,7 +25,7 @@ export default function Contact() {
     <Section id="contacto">
       <FadeIn direction="up">
         <div className="text-center">
-          <h2 className="flex items-center justify-center gap-3 font-headline text-3xl font-bold text-primary">
+          <h2 className="flex items-center justify-center gap-3 font-headline text-2xl sm:text-3xl font-bold text-primary">
             <Phone className="w-8 h-8" />
             {t.contact.sectionTitle}
           </h2>
@@ -61,6 +62,26 @@ export default function Contact() {
                     </span>
                     <span className="text-muted-foreground text-sm truncate">{EMAIL}</span>
                   </div>
+                </Button>
+              </StaggerItem>
+
+              <StaggerItem>
+                <Button
+                  variant="outline"
+                  asChild
+                  className="w-full justify-start text-left h-14 hover:bg-accent/20 hover:text-accent-foreground"
+                >
+                  <a
+                    href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t.contact.whatsappMessage)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <MessageCircle className="mr-4 h-6 w-6 text-accent flex-shrink-0" />
+                    <div className="flex flex-col overflow-hidden">
+                      <span className="font-semibold truncate">WhatsApp</span>
+                      <span className="text-muted-foreground text-sm truncate">{t.contact.whatsappText}</span>
+                    </div>
+                  </a>
                 </Button>
               </StaggerItem>
 

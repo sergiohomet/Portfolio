@@ -12,7 +12,7 @@ export default function Experience() {
   return (
     <Section id="experiencia">
       <FadeIn direction="up">
-        <h2 className="flex items-center gap-3 font-headline text-3xl font-bold text-primary mb-10 text-center justify-center">
+        <h2 className="flex items-center gap-3 font-headline text-2xl sm:text-3xl font-bold text-primary mb-10 text-center justify-center">
           <Briefcase className="w-8 h-8" />
           {t.experience.sectionTitle}
         </h2>
@@ -35,7 +35,7 @@ export default function Experience() {
               ].map(({ role, bullets }) => (
                 <div key={role}>
                   <h4 className="font-semibold text-foreground mb-2">{role}</h4>
-                  <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                  <ul className="list-disc pl-5 space-y-2 text-muted-foreground marker:text-primary/60">
                     {bullets.map((bullet, i) => (
                       <li key={i}>{bullet}</li>
                     ))}
@@ -56,7 +56,7 @@ export default function Experience() {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+              <ul className="list-disc pl-5 space-y-2 text-muted-foreground marker:text-primary/60">
                 {t.experience.freelanceBullets.map((bullet, i) => (
                   <li key={i}>{bullet}</li>
                 ))}
@@ -75,7 +75,7 @@ export default function Experience() {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+              <ul className="list-disc pl-5 space-y-2 text-muted-foreground marker:text-primary/60">
                 {t.experience.uployBullets.map((bullet, i) => (
                   <li key={i}>{bullet}</li>
                 ))}

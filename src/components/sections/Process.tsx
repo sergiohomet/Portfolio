@@ -12,7 +12,7 @@ export default function Process() {
   return (
     <Section id="proceso">
       <FadeIn direction="up">
-        <h2 className="flex items-center gap-3 font-headline text-3xl font-bold text-primary mb-3 justify-center">
+        <h2 className="flex items-center gap-3 font-headline text-2xl sm:text-3xl font-bold text-primary mb-3 justify-center">
           <Route className="w-8 h-8" />
           {t.process.sectionTitle}
         </h2>

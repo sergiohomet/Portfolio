@@ -20,7 +20,7 @@ export default function Education() {
   return (
     <Section id="educacion" className="bg-muted/50 dark:bg-card">
       <FadeIn direction="up">
-        <h2 className="flex items-center justify-center gap-3 font-headline text-3xl font-bold text-primary mb-10 text-center">
+        <h2 className="flex items-center justify-center gap-3 font-headline text-2xl sm:text-3xl font-bold text-primary mb-10 text-center">
           <GraduationCap className="w-8 h-8" />
           {t.education.sectionTitle}
         </h2>

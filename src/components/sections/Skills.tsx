@@ -24,7 +24,7 @@ export default function Skills() {
       <FadeIn direction="up">
         <Card className="shadow-lg">
           <CardHeader>
-            <CardTitle className="flex items-center gap-3 font-headline text-3xl font-bold text-primary justify-center">
+            <CardTitle className="flex items-center gap-3 font-headline text-2xl sm:text-3xl font-bold text-primary justify-center">
               <Wrench className="w-8 h-8" />
               {t.skills.sectionTitle}
             </CardTitle>

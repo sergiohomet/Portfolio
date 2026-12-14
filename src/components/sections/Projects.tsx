@@ -28,7 +28,7 @@ export default function Projects() {
   return (
     <Section id="proyectos" className="bg-muted/50 dark:bg-card">
       <FadeIn direction="up">
-        <h2 className="flex items-center gap-3 font-headline text-3xl font-bold text-primary mb-6">
+        <h2 className="flex items-center gap-3 font-headline text-2xl sm:text-3xl font-bold text-primary mb-6">
           <FolderGit2 className="w-8 h-8" />
           {t.projects.sectionTitle}
         </h2>
