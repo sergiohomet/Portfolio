@@ -45,6 +45,11 @@ export type Translations = {
     filterBusiness: string;
     filterPersonal: string;
   };
+  process: {
+    sectionTitle: string;
+    subtitle: string;
+    steps: { title: string; text: string }[];
+  };
   skills: {
     sectionTitle: string;
     technicalTitle: string;
@@ -156,6 +161,15 @@ export const translations: Record<Locale, Translations> = {
       filterAll: 'All',
       filterBusiness: 'Real businesses',
       filterPersonal: 'Personal projects',
+    },
+    process: {
+      sectionTitle: 'How I Work',
+      subtitle: 'A clear process, from the first conversation to a system people use every day.',
+      steps: [
+        { title: 'Understand the business', text: 'I start with the people who will use it: which processes they run today, what slows them down and what would make their work easier. That way the system solves the real problem, not just the request.' },
+        { title: 'Build in small modules', text: 'I deliver in independent modules with automated tests and frequent reviews, so every part can be tried with real data before moving on to the next one.' },
+        { title: 'Ship and improve', text: 'I deploy to production and keep adjusting based on real use: alerts, data checks and improvements that come from the people working with it every day.' },
+      ],
     },
     skills: {
       sectionTitle: 'Skills',
@@ -277,6 +291,15 @@ export const translations: Record<Locale, Translations> = {
       filterAll: 'Todos',
       filterBusiness: 'Negocios reales',
       filterPersonal: 'Proyectos personales',
+    },
+    process: {
+      sectionTitle: 'Cómo trabajo',
+      subtitle: 'Un proceso claro, desde la primera charla hasta un sistema que la gente usa todos los días.',
+      steps: [
+        { title: 'Entender el negocio', text: 'Empiezo por las personas que lo van a usar: qué procesos hacen hoy, qué les cuesta y qué les facilitaría el trabajo. Así el sistema resuelve el problema real, no solo el pedido.' },
+        { title: 'Construir por módulos', text: 'Entrego en módulos independientes, con tests automatizados y revisiones frecuentes, para que cada parte se pruebe con datos reales antes de pasar a la siguiente.' },
+        { title: 'Publicar y mejorar', text: 'Lo pongo en producción y lo sigo ajustando a partir del uso real: avisos, controles de datos y mejoras que salen de quienes trabajan con él todos los días.' },
+      ],
     },
     skills: {
       sectionTitle: 'Habilidades',
