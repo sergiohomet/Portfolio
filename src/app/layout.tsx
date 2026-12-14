@@ -6,7 +6,7 @@ import { ClientProviders } from '@/components/ClientProviders';
 
 export const metadata: Metadata = {
   title: 'Sergio Homet',
-  description: 'Front End Developer specialized in React, TypeScript and AI-augmented workflows.',
+  description: 'Full Stack Developer specialized in React, TypeScript and Supabase, building systems that real businesses use every day.',
 };
 
 export default function RootLayout({

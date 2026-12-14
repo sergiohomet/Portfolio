@@ -10,7 +10,7 @@ export type Translations = {
   hero: {
     subtitle: string;
     description: string;
-    roleFreelance: string;
+    roleCurrent: string;
     roleStudy: string;
     btnProjects: string;
     btnExperience: string;
@@ -107,10 +107,10 @@ export const translations: Record<Locale, Translations> = {
       contact: 'Contact me',
     },
     hero: {
-      subtitle: 'Front End Developer · Freelance',
+      subtitle: 'Full Stack Developer',
       description:
         'I build modern, scalable, results-oriented web applications. I integrate AI tools into my workflow to deliver higher-quality solutions with full end-to-end autonomy — from architecture to client delivery.',
-      roleFreelance: 'Freelance Software Developer',
+      roleCurrent: 'Full Stack Developer at Sersac SAS',
       roleStudy: 'UTN Student',
       btnProjects: 'My Projects',
       btnExperience: 'Experience',
@@ -239,10 +239,10 @@ export const translations: Record<Locale, Translations> = {
       contact: 'Contáctame',
     },
     hero: {
-      subtitle: 'Front End Developer · Freelance',
+      subtitle: 'Full Stack Developer',
       description:
         'Desarrollo aplicaciones web modernas, escalables y orientadas a resultados. Integro herramientas de IA en mi flujo de trabajo para entregar soluciones de mayor calidad con autonomía end-to-end: desde la arquitectura hasta la entrega al cliente.',
-      roleFreelance: 'Freelance Software Developer',
+      roleCurrent: 'Programador Full Stack en Sersac SAS',
       roleStudy: 'Estudiante en UTN',
       btnProjects: 'Mis Proyectos',
       btnExperience: 'Experiencia',

@@ -65,7 +65,7 @@ export default function Hero() {
               >
                 <div className="flex items-center gap-2 justify-center lg:justify-start">
                   <Briefcase className="w-4 h-4 text-accent" />
-                  <span>{t.hero.roleFreelance}</span>
+                  <span>{t.hero.roleCurrent}</span>
                 </div>
                 <div className="flex items-center gap-2 justify-center lg:justify-start">
                   <GraduationCap className="w-4 h-4 text-accent" />
