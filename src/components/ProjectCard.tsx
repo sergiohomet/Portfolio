@@ -11,6 +11,7 @@ export type CaseStudyItem = { label: string; text: string };
 
 type ProjectCardProps = {
   title: string;
+  year?: number;
   description: string;
   repoUrl?: string;
   liveUrl?: string;
@@ -28,6 +29,7 @@ type ProjectCardProps = {
 
 export function ProjectCard({
   title,
+  year,
   description,
   repoUrl,
   liveUrl,
@@ -50,7 +52,10 @@ export function ProjectCard({
     <Card className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
       <div className={cn("grid grid-cols-1 md:grid-cols-2", isReversed ? "md:grid-flow-col-dense" : "")}>
         <div className={cn("p-6 sm:p-8 flex flex-col justify-center", isReversed ? "md:col-start-2" : "md:row-start-1")}>
-          <h3 className="font-headline text-2xl font-bold md:row-start-1">{title}</h3>
+          <div className="flex items-baseline justify-between gap-4">
+            <h3 className="font-headline text-2xl font-bold md:row-start-1">{title}</h3>
+            {year && <span className="text-sm text-muted-foreground">{year}</span>}
+          </div>
           <div className="md:hidden mt-4">
             {carousel ?? children ?? (
               <div className="w-full h-48 bg-muted rounded-lg flex items-center justify-center">

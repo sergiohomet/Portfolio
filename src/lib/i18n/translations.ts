@@ -40,6 +40,10 @@ export type Translations = {
     caseProblem: string;
     caseSolution: string;
     caseResult: string;
+    filterLabel: string;
+    filterAll: string;
+    filterBusiness: string;
+    filterPersonal: string;
   };
   skills: {
     sectionTitle: string;
@@ -148,6 +152,10 @@ export const translations: Record<Locale, Translations> = {
       caseProblem: 'Problem',
       caseSolution: 'Solution',
       caseResult: 'Result',
+      filterLabel: 'Filter projects',
+      filterAll: 'All',
+      filterBusiness: 'Real businesses',
+      filterPersonal: 'Personal projects',
     },
     skills: {
       sectionTitle: 'Skills',
@@ -265,6 +273,10 @@ export const translations: Record<Locale, Translations> = {
       caseProblem: 'Problema',
       caseSolution: 'Solución',
       caseResult: 'Resultado',
+      filterLabel: 'Filtrar proyectos',
+      filterAll: 'Todos',
+      filterBusiness: 'Negocios reales',
+      filterPersonal: 'Proyectos personales',
     },
     skills: {
       sectionTitle: 'Habilidades',
